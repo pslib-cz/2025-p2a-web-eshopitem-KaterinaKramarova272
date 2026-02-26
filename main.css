@@ -1,0 +1,101 @@
+@layer reset, layout, theme;
+
+@layer reset {
+    /* Your reset styles */
+}
+
+@layer layout {
+    /* Your layout styles */
+}
+
+@layer theme {
+    body {
+        font-family: 'Source Sans 3';
+    }
+    .products {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    }
+    .card{
+        border: 1px solid #ccc;
+    }
+    .logo{
+
+    }
+    .image{
+        width: 100%;
+        height: auto;
+    }
+    .rating {
+        color: gray;
+        display: flex;
+        justify-content: space-between;
+    }
+    .name-link {
+        text-decoration: none;
+        color: black;
+        font-size: large;
+        font-weight: bold;
+    }
+    .tag {
+        display: inline-block;
+        border: 2px solid greenyellow;
+        padding: 0.25em 0.5em;
+        border-radius: 1em;
+    }
+    .info-price{
+        display: flex;
+        justify-content: space-between;
+    }
+    .discount {
+        color: red;
+    }
+    .normal{
+        color: gray;
+    }
+    .lowest-price {
+        text-decoration: line-through;
+    }
+    .buy{
+        display: flex;
+        justify-content: space-between;
+    }
+    .available {
+        color: green;
+    }
+    .buy-button{
+        display: inline-block;
+        background-color: black;
+        color: white;
+        padding: 0.5em 0.75em;
+        cursor: pointer;
+        border-radius: 0.75em;
+        text-decoration: none;
+    }
+    .vip {
+        background-color: lightgray;
+        padding: 5px 10px;
+        border-radius: 5px;
+    }
+    .vip-price{
+        display: flex;
+        justify-content: space-between;
+    }
+    .vip-logo {
+        width: 20px;
+        height: 20px;
+    }
+    .vip-button {
+        display: inline-block;
+        background-color: greenyellow;
+        padding: 5px 10px;
+        cursor: pointer;
+        border-radius: 5px;
+        
+    }
+}
+
+
+
+
