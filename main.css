@@ -1,68 +1,105 @@
-@layer reset, layout, theme;
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+    
+@layer reset, init, design;
 
 @layer reset {
-    /* Your reset styles */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+}
+@layer init{
+    :root {
+        --primary-color: #06141d;
+        --secondary-color: #0ce277;
+        --price-color: #c61212;
+        --vip-bg: #f3f3f3;
+        --color-text-normal: lightgray;
+    }
+    
 }
 
-@layer layout {
-    /* Your layout styles */
-}
+@layer design{
 
-@layer theme {
+
     body {
-        font-family: 'Source Sans 3';
+        font-family: 'Source Sans 3', sans-serif;
+        font-size: 1.2em;
     }
     .products {
     display: grid; 
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
     }
-    .card{
-        border: 1px solid #ccc;
+    .card {
+        display: grid;
+        grid-template-rows: subgrid;
+        gap: 0.5em;
+        grid-row-end: span 10;
     }
     .logo{
+        text-align: center;
 
     }
     .image{
+        object-fit: cover;
         width: 100%;
-        height: auto;
+        height: 100%;
     }
-    .rating {
+    .rating { 
         color: gray;
         display: flex;
         justify-content: space-between;
+        align-items: center;
+    }
+    .stars {
+        display: flex;
+        color: var(--secondary-color);
     }
     .name-link {
         text-decoration: none;
         color: black;
-        font-size: large;
+        font-size: 1.25em;
         font-weight: bold;
+        margin-bottom: 0.5em;
     }
     .tag {
         display: inline-block;
-        border: 2px solid greenyellow;
+        border: 2px solid var(--secondary-color);
         padding: 0.25em 0.5em;
         border-radius: 1em;
+        margin: 0.5em 0;
     }
     .info-price{
         display: flex;
         justify-content: space-between;
     }
+    .number {
+        font-size: 1.5em;
+    }
     .discount {
-        color: red;
+        color: var(--price-color);
     }
     .normal{
-        color: gray;
+        color: var(--color-text-normal);
     }
     .lowest-price {
         text-decoration: line-through;
+        gap: 0.25em;
+        display: flex;
+        align-items: center;
+        font-size: small;
+        justify-content: right; 
     }
     .buy{
         display: flex;
         justify-content: space-between;
+        align-items: center;
     }
     .available {
-        color: green;
+        color: #1ba76f;
+        font-weight: bold;
     }
     .buy-button{
         display: inline-block;
@@ -74,25 +111,47 @@
         text-decoration: none;
     }
     .vip {
-        background-color: lightgray;
-        padding: 5px 10px;
-        border-radius: 5px;
+        background-color: var(--vip-bg);
+        padding: 0.5em 0.5em;
+        border-radius: 0.5em;
     }
     .vip-price{
         display: flex;
         justify-content: space-between;
+        align-items: center;
+    }
+    .vip-info {
+        display: flex;
+        align-items: center;
+        gap: 1.2em;
     }
     .vip-logo {
-        width: 20px;
-        height: 20px;
+        width: 2em;
+        height: 2em; 
     }
     .vip-button {
         display: inline-block;
-        background-color: greenyellow;
-        padding: 5px 10px;
+        background-color: var(--secondary-color);
+        padding:  0.25em 1em;
         cursor: pointer;
-        border-radius: 5px;
-        
+        border-radius: 1.5em;
+        text-decoration: none;
+        color: black;
+    }
+
+    .compare {
+        justify-content: center;
+        display: flex;
+        gap: 0.5em;
+    }
+    .add {
+        text-decoration: none;
+        color: gray;
+        font-size: 0.9em;
+    }
+    .icon {
+        width: 1em;
+        height: auto;
     }
 }
 
