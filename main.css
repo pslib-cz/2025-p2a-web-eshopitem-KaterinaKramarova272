@@ -1,0 +1,216 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+    
+@layer reset, init, design;
+
+@layer reset {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+}
+@layer init{
+    :root {
+        --primary-color: #06141d;
+        --secondary-color: #0ce277;
+        --price-color: #c61212;
+        --vip-bg: #f3f3f3;
+        --color-text-normal: lightgray;
+    }
+    
+}
+
+@layer design{
+    body {
+        font-family: 'Source Sans 3', sans-serif;
+        font-size: 1.2em;
+    }
+    .products {
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1600px;
+    margin: auto;
+    }
+    .card {
+        display: grid;
+        grid-template-rows: subgrid;
+        gap: 0.5em;
+        grid-row-end: span 9;
+    }
+    .logo{
+        text-align: center;
+
+    }
+    .image{
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+    }
+    .quick-info { 
+        color: gray;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .stars {
+        display: flex;
+        color: var(--secondary-color);
+    }
+    .rating {
+        display: flex;
+        align-items: center;
+        gap: 0.25em;
+    }
+    .rating-text {
+        font-size: small;
+        color: var(--primary-color)
+    }
+    .image-container {
+        position: relative;
+    }
+    .icon-action {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+    }
+    .icon-time{
+        background-color: var(--primary-color);
+        color: white;
+        padding: 3px;
+    }
+    .icon-time svg {
+        display: block;
+    }
+    .time-delivery{
+        position: absolute;
+        right: -1px;
+        top: 12px;
+        background-color: white;
+        color: black;
+        gap: 0.25em;
+        display: flex;
+        align-items: center;
+        border-top-left-radius: 20px;
+        border-bottom-left-radius: 20px;
+        font-size: small;
+        overflow: hidden;
+    }
+
+    .name-link {
+        text-decoration: none;
+        color: black;
+        font-size: 1.25em;
+        font-weight: bold;
+        margin-bottom: 0.5em;
+    }
+
+    .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5em;
+        align-self: start;
+    }
+    .tag-special {
+        display: inline-block;
+        border: 1px solid var(--secondary-color);
+        padding: 0.25em 0.5em;
+        border-radius: 1em;
+    }
+    .tag-normal {
+        display: inline-block;
+        border: 1px solid var(--color-text-normal);
+        padding: 0.25em 0.5em;
+        border-radius: 1em;
+    }
+    .info {
+        margin-bottom: 5em;
+    }
+    .info-price{
+        display: flex;
+        justify-content: space-between;
+        align-self: end;
+    }
+    .number {
+        font-size: 1.5em;
+    }
+    .discount {
+        color: var(--price-color);
+    }
+    .normal{
+        color: var(--color-text-normal);
+    }
+    .lowest-price {
+        text-decoration: line-through;
+        gap: 0.25em;
+        display: flex;
+        align-items: center;
+        font-size: small;
+        justify-content: right; 
+    }
+    .buy{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .available {
+        color: #1ba76f;
+        font-weight: bold;
+    }
+    .buy-button{
+        display: inline-block;
+        background-color: black;
+        color: white;
+        padding: 0.5em 1em;
+        cursor: pointer;
+        border-radius: 1.5em;
+        text-decoration: none;
+    }
+    .vip {
+        background-color: var(--vip-bg);
+        padding: 0.5em 0.5em;
+        border-radius: 0.5em;
+    }
+    .vip-price{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .vip-info {
+        display: flex;
+        align-items: center;
+        gap: 1.2em;
+    }
+    .vip-logo {
+        width: 2em;
+        height: 2em; 
+    }
+    .vip-button {
+        display: inline-block;
+        background-color: var(--secondary-color);
+        padding:  0.25em 1em;
+        cursor: pointer;
+        border-radius: 1.5em;
+        text-decoration: none;
+        color: black;
+    }
+
+    .compare {
+        justify-content: center;
+        display: flex;
+        gap: 0.5em;
+    }
+    .add {
+        text-decoration: none;
+        color: gray;
+        font-size: 0.9em;
+    }
+    .icon {
+        width: 1em;
+        height: auto;
+    }
+}
+
+
+
+
